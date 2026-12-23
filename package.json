@@ -1,0 +1,1 @@
+{"description":"SBD Monsters — Hevy Labs entry. Your squat, bench and deadlift raise a monster.","name":"sbd-monsters","private":true,"scripts":{"test":"node tests/summarize.test.mjs"},"type":"module","version":"0.1.0"}
